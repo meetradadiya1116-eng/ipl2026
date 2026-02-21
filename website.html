@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meet | Premium Store</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Meet<span>.</span></div>
+        <div class="nav-links">
+            <a href="#">Shop</a>
+            <a href="#">Collections</a>
+            <div class="cart-icon" onclick="toggleCart()">
+                <i class="ph ph-shopping-bag"></i>
+                <span id="cart-count">0</span>
+            </div>
+        </div>
+    </nav>
+
+    <div id="cart-drawer" class="cart-drawer">
+        <div class="cart-header">
+            <h3>Your Bag</h3>
+            <i class="ph ph-x" onclick="toggleCart()"></i>
+        </div>
+        <div id="cart-items"></div>
+        <div class="cart-footer">
+            <button class="checkout-btn">Checkout Now</button>
+        </div>
+    </div>
+
+    <section class="hero">
+        <div class="hero-content">
+            <span class="badge">New Collection 2026</span>
+            <h1>Design Meets <br> Comfort.</h1>
+            <p>Experience the intersection of luxury and everyday utility.</p>
+            <a href="#shop" class="btn-main">Explore Shop</a>
+        </div>
+    </section>
+
+    <main class="container" id="shop">
+        <div class="section-title">
+            <h2>Trending Now</h2>
+            <p>Our most loved pieces this week.</p>
+        </div>
+        <div class="product-grid" id="product-grid"></div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

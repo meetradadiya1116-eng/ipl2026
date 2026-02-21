@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>IPL 2026 - All Teams</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:linear-gradient(-45deg,#141e30,#243b55,#0f2027,#2c5364);
+background-size:400% 400%;
+animation:bgMove 8s ease infinite;
+color:white;
+}
+
+@keyframes bgMove{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+h1{
+text-align:center;
+padding:30px;
+font-size:40px;
+letter-spacing:2px;
+}
+
+.container{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:30px;
+padding:20px;
+}
+
+/* Flip Card */
+.card{
+width:300px;
+height:350px;
+perspective:1000px;
+}
+
+.card-inner{
+width:100%;
+height:100%;
+position:relative;
+transition:transform 0.8s;
+transform-style:preserve-3d;
+}
+
+.card:hover .card-inner{
+transform:rotateY(180deg);
+}
+
+.card-front, .card-back{
+position:absolute;
+width:100%;
+height:100%;
+backface-visibility:hidden;
+border-radius:20px;
+overflow:hidden;
+box-shadow:0 10px 30px rgba(0,0,0,0.5);
+}
+
+.card-front{
+background:white;
+color:black;
+}
+
+.card-front img{
+width:100%;
+height:200px;
+object-fit:cover;
+}
+
+.card-front h2{
+text-align:center;
+padding:15px;
+}
+
+.card-back{
+background:rgba(0,0,0,0.9);
+transform:rotateY(180deg);
+padding:20px;
+overflow-y:auto;
+}
+
+.card-back h3{
+text-align:center;
+margin-bottom:10px;
+}
+
+.card-back ul{
+font-size:14px;
+line-height:1.6;
+}
+
+footer{
+text-align:center;
+padding:20px;
+margin-top:30px;
+background:black;
+}
+
+@media(max-width:768px){
+.container{
+flex-direction:column;
+align-items:center;
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>🏏 IPL 2026 - All 10 Teams</h1>
+
+<div class="container">
+
+<!-- Gujarat Titans -->
+<div class="card">
+<div class="card-inner">
+<div class="card-front">
+<img src="data:image/jpeg;base64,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">
+<h2>Gujarat Titans</h2>
+</div>
+<div class="card-back">
+<h3>Playing 11</h3>
+<ul>
+<li>Shubman Gill</li>
+<li>Sai Sudarshan</li>
+<li>Jos Buttler</li>
+<li>Washington Sundar</li>
+<li>Glenn Phillips</li>
+<li>Rashid Khan</li>
+<li>Rahul Tewatiya</li>
+<li>Sai Kishore</li>
+<li>Kagiso Rabada</li>
+<li>Mohmmad Siraj</li>
+<li>Prasidh Krishna</li>
+</ul>
+</div>
+</div>
+</div>
+
+<!-- Mumbai Indians -->
+<div class="card">
+<div class="card-inner">
+<div class="card-front">
+<img src="https://d1u68zc0161z8s.cloudfront.net/wp-content/uploads/2022/04/Mumbai-Indians-IPL-Dashboard-l-Radarr.png">
+<h2>Mumbai Indians</h2>
+</div>
+<div class="card-back">
+<h3>Playing 11</h3>
+<ul>
+<li>Rohit Sharma</li>
+<li>Quntion Decock</li>
+<li>Tilak Verma</li>
+<li>Suryakumar Yadav</li>
+<li>Hardik Pandya</li>
+<li>Will Jack</li>
+<li>Nehal Wadhera</li>
+<li>Mayank Markande</li>
+<li>Trent Boult</li>
+<li>Deepak Chahar</li>
+<li>Jasprit Bumrah/li>
+</ul>
+</div>
+</div>
+</div>
+
+<!-- RCB -->
+<div class="card">
+<div class="card-inner">
+<div class="card-front">
+<img src="https://pbs.twimg.com/media/GJCsUKsWQAAjTBF.jpg">
+<h2>Royal Challengers Bengaluru</h2>
+</div>
+<div class="card-back">
+<h3>Playing 11</h3>
+<ul>
+<li>Virat Kohli</li>
+<li>Philip Salt</li>
+<li>Devdut Paddikal</li>
+<li>Rajat Patidar(c)</li>
+<li>Tim David</li>
+<li>Jitesh Sharma</li>
+<li>Romario Shephard</li>
+<li>Krunal Pandya</li>
+<li>Josh Hazelwood</li>
+<li>Yash Dayal</li>
+<li>Bhuvneshwar Kumar</li>
+</ul>
+</div>
+</div>
+</div>
+
+<!-- CSK -->
+<div class="card">
+<div class="card-inner">
+<div class="card-front">
+<img src="https://upload.wikimedia.org/wikipedia/en/thumb/2/2b/Chennai_Super_Kings_Logo.svg/500px-Chennai_Super_Kings_Logo.svg.png">
+<h2>Chennai Super Kings</h2>
+</div>
+<div class="card-back">
+<h3>Playing 11</h3>
+<ul>
+<li>Ayush Mhatre </li>
+<li>Urvil Patel</li>
+<li>Ruturaj Gaikwad</li>
+<li>Shivam Dube</li>
+<li>Sanju Samson</li>
+<li>Dewald Brevis</li>
+<li>Kartik Sharma</li>
+<li>Prashant Veer</li>
+<li>Noor Ahmed</li>
+<li>Khaleel Ahmed</li>
+<li>Matt Henry</li>
+</ul>
+</div>
+</div>
+</div>
+
+<!-- Delhi Capitals -->
+<div class="card">
+<div class="card-inner">
+<div class="card-front">
+<img src="https://upload.wikimedia.org/wikipedia/en/thumb/2/2f/Delhi_Capitals.svg/1280px-Delhi_Capitals.svg.png">
+<h2>Delhi Capitals</h2>
+</div>
+<div class="card-back">
+<h3>Playing 11</h3>
+<ul>
+<li>Rishabh Pant</li>
+<li>David Warner</li>
+<li>Prithvi Shaw</li>
+<li>Axar Patel</li>
+<li>Kuldeep Yadav</li>
+<li>Anrich Nortje</li>
+<li>Mitchell Marsh</li>
+<li>Khaleel Ahmed</li>
+<li>Lalit Yadav</li>
+<li>Mukesh Kumar</li>
+<li>Tristan Stubbs</li>
+</ul>
+</div>
+</div>
+</div>
+
+<!-- SRH -->
+<div class="card">
+<div class="card-inner">
+<div class="card-front">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0jvb5s_BaxUh__ZE77UZdEPFe7S8MDPIcCQ&s">
+<h2>Sunrisers Hyderabad</h2>
+</div>
+<div class="card-back">
+<h3>Playing 11</h3>
+<ul>
+<li>Pat Cummins</li>
+<li>Abhishek Sharma</li>
+<li>Rahul Tripathi</li>
+<li>Heinrich Klaasen</li>
+<li>Aiden Markram</li>
+<li>Bhuvneshwar Kumar</li>
+<li>Umran Malik</li>
+<li>Washington Sundar</li>
+<li>Mayank Agarwal</li>
+<li>T Natarajan</li>
+<li>Marco Jansen</li>
+</ul>
+</div>
+</div>
+</div>
+
+<!-- RR -->
+<div class="card">
+<div class="card-inner">
+<div class="card-front">
+<img src="https://upload.wikimedia.org/wikipedia/en/thumb/5/5c/This_is_the_logo_for_Rajasthan_Royals%2C_a_cricket_team_playing_in_the_Indian_Premier_League_%28IPL%29.svg/1280px-This_is_the_logo_for_Rajasthan_Royals%2C_a_cricket_team_playing_in_the_Indian_Premier_League_%28IPL%29.svg.png">
+<h2>Rajasthan Royals</h2>
+</div>
+<div class="card-back">
+<h3>Playing 11</h3>
+<ul>
+<li>Sanju Samson</li>
+<li>Jos Buttler</li>
+<li>Yashasvi Jaiswal</li>
+<li>Trent Boult</li>
+<li>Chahal</li>
+<li>Riyan Parag</li>
+<li>Shimron Hetmyer</li>
+<li>R Ashwin</li>
+<li>Dhruv Jurel</li>
+<li>Sandeep Sharma</li>
+<li>Navdeep Saini</li>
+</ul>
+</div>
+</div>
+</div>
+
+<!-- KKR -->
+<div class="card">
+<div class="card-inner">
+<div class="card-front">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPEjQIgiCHfmpeTjeC8FQTOgDrgwYJk7QErA&s">
+<h2>Kolkata Knight Riders</h2>
+</div>
+<div class="card-back">
+<h3>Playing 11</h3>
+<ul>
+<li>Shreyas Iyer</li>
+<li>Andre Russell</li>
+<li>Sunil Narine</li>
+<li>Rinku Singh</li>
+<li>Venkatesh Iyer</li>
+<li>Varun Chakravarthy</li>
+<li>Nitish Rana</li>
+<li>Mitchell Starc</li>
+<li>Rahmanullah Gurbaz</li>
+<li>Harshit Rana</li>
+<li>Phil Salt</li>
+</ul>
+</div>
+</div>
+</div>
+
+<!-- PBKS -->
+<div class="card">
+<div class="card-inner">
+<div class="card-front">
+<img src="https://upload.wikimedia.org/wikipedia/en/thumb/d/d4/Punjab_Kings_Logo.svg/250px-Punjab_Kings_Logo.svg.png">
+<h2>Punjab Kings</h2>
+</div>
+<div class="card-back">
+<h3>Playing 11</h3>
+<ul>
+<li>Shikhar Dhawan</li>
+<li>Liam Livingstone</li>
+<li>Kagiso Rabada</li>
+<li>Arshdeep Singh</li>
+<li>Sam Curran</li>
+<li>Jitesh Sharma</li>
+<li>Jonny Bairstow</li>
+<li>Rahul Chahar</li>
+<li>Harpreet Brar</li>
+<li>Prabhsimran Singh</li>
+<li>Rishi Dhawan</li>
+</ul>
+</div>
+</div>
+</div>
+
+<!-- LSG -->
+<div class="card">
+<div class="card-inner">
+<div class="card-front">
+<img src="https://upload.wikimedia.org/wikipedia/en/thumb/a/a9/Lucknow_Super_Giants_IPL_Logo.svg/250px-Lucknow_Super_Giants_IPL_Logo.svg.png">
+<h2>Lucknow Super Giants</h2>
+</div>
+<div class="card-back">
+<h3>Playing 11</h3>
+<ul>
+<li>KL Rahul</li>
+<li>Quinton de Kock</li>
+<li>Marcus Stoinis</li>
+<li>Nicholas Pooran</li>
+<li>Ravi Bishnoi</li>
+<li>Krunal Pandya</li>
+<li>Mark Wood</li>
+<li>Mohsin Khan</li>
+<li>Ayush Badoni</li>
+<li>Deepak Hooda</li>
+<li>Yash Thakur</li>
+</ul>
+</div>
+</div>
+</div>
+
+</div>
+
+<footer>
+Made By Meet Radadiya❤️ | IPL Animated Website
+</footer>
+
+</body>
+</html>
